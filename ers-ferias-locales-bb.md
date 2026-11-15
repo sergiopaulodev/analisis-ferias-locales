@@ -297,10 +297,9 @@ INGENIERIA DE REQUERIMIENTOS
 
 **Trazabilidad**: vínculo que permite seguir cada requerimiento hasta su módulo y su caso de uso.
 
- 
-**NOTAS**: 
 
-**integrantes**:
+
+**Analistas de requerimientos**:
 *Manuel Murano*
 *Sergio Torres Fernandez*
 *Facundo Martinez*
