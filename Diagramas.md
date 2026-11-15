@@ -4,7 +4,7 @@
 
 **Diagrama de USO (Feriante/Instructor Municipal/Analista BI)**
 
-<img width="1329" height="784" alt="Gemini_Generated_Image_gji99ugji99ugji9" src="https://github.com/user-attachments/assets/74fd4291-5dcb-4e63-b857-cfd4e891b96f" />
+<img width="1043" height="542" alt="image" src="https://github.com/user-attachments/assets/607a130b-6333-4522-989a-fd2470fa81a6" />
 
 **Diagrama de USO (General)**
 
